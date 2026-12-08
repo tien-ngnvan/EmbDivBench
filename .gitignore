@@ -17,3 +17,9 @@ __pycache__/
 # ignore tokens
 .env
 .mcp.json
+papers/
+results/
+analysis/.hf_cache
+analysis/.cache
+analysis/figures/
+analysis/out/
